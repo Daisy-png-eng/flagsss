@@ -1,0 +1,101 @@
+h1{
+    text-align:center ;
+}
+.main{
+    height:300px ;
+    border: 10px solid black;
+width: 600px;
+}
+.a{
+    height:100px;
+    width: 600px;
+    background-color:#0072CE ;
+}
+.b{
+    height:100px;
+    width: 600px;
+    background-color:black;
+}
+.c{
+    height:100px;
+    width: 600px;
+    background-color:white;
+}
+h2{
+    text-align:center ;
+font-size:40px;
+}
+.big{
+    width:600px;
+    height:300px;
+    background-color:white;
+    border:10px solid rgb(230, 226, 222);
+    align-items:center ;
+    display:flex ;
+    justify-content: center ;
+}
+.small{
+    width:150px ;
+    height:150px ;
+    background-color:red ;
+    border-radius:50% ;
+    
+}
+h3{text-align:center ;
+font-size:40px;
+}
+.start{
+    height:300px ;
+    border: 10px solid rgb(250, 247, 247);
+width: 600px;
+}
+.d{
+    height:100px;
+    width: 600px;
+    background-color:maroon ;
+}
+.e{
+    height:100px;
+    width: 600px;
+    background-color:rgb(0, 53, 109);
+    lign-items:center ;
+justify-content: center;
+display:flex ;
+}
+
+.f{
+    height:100px;
+    width: 600px;
+    background-color:maroon;
+}
+.g{
+    width:100px ;
+    height:100px ;
+    background-color:aliceblue ;
+    border-radius:50% ;
+    top:50% ;
+    left: 50%;
+    
+}
+h3{
+    text-align:center ;
+    font-size:40 ;
+}
+h3{
+    text-align: center;
+    font: size 40px; ;
+}
+.zo{
+    height: 150px;
+    width: 600px;
+    background-color:rgb(73, 73, 239) ;
+}
+.h{
+    height: 150px;
+    width:600px ;
+    background-color:yellow ;
+
+}
+
+
+
